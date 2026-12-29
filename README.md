@@ -1,3 +1,7 @@
+[![make.fun · u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe](https://make.fun/badge/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe.svg)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe?utm_source=github&utm_medium=readme&utm_campaign=u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
+[![rank](https://make.fun/badge/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe/sec90227-cloud/gobull-quote-entry/rank.svg)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
+[![reward](https://make.fun/badge/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe/sec90227-cloud/gobull-quote-entry/reward.svg)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe?utm_source=github&utm_medium=readme&utm_campaign=u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
+
 # GoBull Waitlist Quote — make.fun Bounty Entry
 
 Entry for the make.fun bounty: quote the GoBull AI waitlist post on X.
